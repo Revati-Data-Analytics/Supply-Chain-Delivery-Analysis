@@ -1,4 +1,23 @@
-# Supply Chain Shipment and Delivery Analysis
+#  Data Analytics – FedEx Project
+
+## Supply Chain Shipment and Delivery Analysis
+
+### Project Overview
+This project focuses on analyzing FedEx-related supply chain shipment and delivery data to understand shipment performance, delivery status, shipping methods, and delivery outcomes.
+
+### Project Objectives
+- Analyze shipment and delivery performance.
+- Compare different shipment modes.
+- Understand delivery status and delays.
+- Identify important operational trends.
+- Generate meaningful business insights.
+
+### Tools & Technologies
+- Python
+- Google Colab
+- Pandas
+- Matplotlib
+- Data Visualization
 
 ## Project Overview
 This project focuses on analyzing supply chain shipment and delivery data to understand delivery performance, shipment trends, and operational insights.
