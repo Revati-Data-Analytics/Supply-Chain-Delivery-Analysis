@@ -30,14 +30,16 @@ The objective is to explore the dataset, perform data analysis, and create visua
 This project helped me understand how data analysis can be used to explore supply chain operations and generate meaningful business insights.
 ## Project Screenshots
 
+
 ### 1. Dataset Preview
-![Dataset Preview](Screenshots/01_Dataset_Preview.png)
+![Dataset Preview](01_Dataset_Preview.png)
 
 ### 2. Delivery Status Analysis
-![Delivery Status](Screenshots/02_Delivery_Status.png)
+![Delivery Status](02_Delivery_Status.png)
 
 ### 3. Shipment and Delivery Performance
-![Shipment Performance](Screenshots/03_Shipment_Delivery_Performance.png)
+![Shipment Performance](03_Shipment_Delivery_Performance.png)
 
 ### 4. Final Business Insights
-![Business Insights](Screenshots/04_Final_Business_Insights.png)
+![Business Insights](04_Final_Business_Insights.png)
+
